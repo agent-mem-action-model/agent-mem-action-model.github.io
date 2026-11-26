@@ -1,4 +1,10 @@
-# 2AM project website
+# AgentMem project website
+
+Current homepage: November 2026 AgentMem revision. Edit `index.html`, `agentmem.css`, and `agentmem.js`. The narrated 112-second overview appears first; five individual log demos follow. See `CURRENT_RELEASE.md` for current content and media provenance.
+
+The original website is preserved at `/workshop/` with independent CSS, JS and assets. The following notes describe that historical release, not the updated homepage.
+
+## Historical 2AM release
 
 Official research project page for **2AM: Grounding Agent-Side Memory as Guidance for Steerable Action Models in Long-Horizon Manipulation**.
 
