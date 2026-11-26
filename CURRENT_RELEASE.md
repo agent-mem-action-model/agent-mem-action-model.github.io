@@ -1,5 +1,9 @@
 # AgentMem website revision — November 26, 2026
 
+Open release: https://github.com/utomm/AgentMem-Action-Model and https://huggingface.co/collections/you2who/agentmem-models-and-annotations-6b07deecb14d1c8e0abb5070 . The collection includes benchmark-specific VLM/VLA checkpoints and annotation datasets, not a redistributed copy of all original benchmark data.
+
+Locally hosted platform marks: GitHub https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png and Hugging Face https://huggingface.co/front/assets/huggingface_logo-noborder.svg . Marks identify link destinations and retain their original appearance.
+
 The current homepage follows the author-provided `2AM-Overleaf` manuscript, now titled AgentMem. `assets/current/AgentMem.pdf` is the supplied local manuscript, not a claim that arXiv has already updated. The original arXiv v1 and original 2AM page remain explicitly labeled under `/workshop/`.
 
 ## Current assets
