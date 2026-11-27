@@ -1,5 +1,9 @@
 # AgentMem website revision — November 26, 2026
 
+November 27: both Paper links now point to https://arxiv.org/abs/2609.11308 . The benchmark result figure is replaced by native HTML/CSS stacked bars and expandable accessible tables (`results-chart.js`, `results-chart.css`, `results-data.js`). Data preserves `figure_comparison_selection.json` from the manuscript's chart build, not the older layout-only radar draft. Group widths use task weights; labels retain reported aggregate rates even where printed subgroup means differ. All 38 method rows remain, including paired LIBERO-Mem SR/completion and RMBench's separately reported 10-task rates. Layout uses two columns above 950 CSS pixels and one below.
+
+Scene thumbnails come from the manuscript's `benchmark_task_image_sources.json` and `task_preview_selection.json`; each image's original source URL is retained in `results-data.js`. Only these photographs remain raster; the numerical plot is not a screenshot.
+
 Open release: https://github.com/utomm/AgentMem-Action-Model and https://huggingface.co/collections/you2who/agentmem-models-and-annotations-6b07deecb14d1c8e0abb5070 . The collection includes benchmark-specific VLM/VLA checkpoints and annotation datasets, not a redistributed copy of all original benchmark data.
 
 Locally hosted platform marks: GitHub https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png and Hugging Face https://huggingface.co/front/assets/huggingface_logo-noborder.svg . Marks identify link destinations and retain their original appearance.
