@@ -1,5 +1,7 @@
 # AgentMem website revision — November 26, 2026
 
+December 2: verified arXiv v3 (November 30, 2026), now titled AgentMem. Current-page paper links explicitly target `/abs/2609.11308v3`; Workshop page paper/PDF/citation URLs are pinned to v1. The bundled local PDF is retained as a historical artifact and is not the active Paper link.
+
 November 27: both Paper links now point to https://arxiv.org/abs/2609.11308 . The benchmark result figure is replaced by native HTML/CSS stacked bars and expandable accessible tables (`results-chart.js`, `results-chart.css`, `results-data.js`). Data preserves `figure_comparison_selection.json` from the manuscript's chart build, not the older layout-only radar draft. Group widths use task weights; labels retain reported aggregate rates even where printed subgroup means differ. All 38 method rows remain, including paired LIBERO-Mem SR/completion and RMBench's separately reported 10-task rates. Layout uses two columns above 950 CSS pixels and one below.
 
 Scene thumbnails come from the manuscript's `benchmark_task_image_sources.json` and `task_preview_selection.json`; each image's original source URL is retained in `results-data.js`. Only these photographs remain raster; the numerical plot is not a screenshot.
